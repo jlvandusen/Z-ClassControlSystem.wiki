@@ -33,4 +33,4 @@ Builds = `versions.json` counters at the time; each board's banner shows `build 
 
 
 ---
-*Source: [`docs/CHANGELOG.md`](https://github.com/jlvandusen/Z-ClassControlSystem/blob/main/docs/CHANGELOG.md) — regenerated 2026-08-23 by `tools/release/publish-wiki.py`. Edit the repo copy, not the wiki.*
+*Source: [`docs/CHANGELOG.md`](https://github.com/jlvandusen/Z-ClassControlSystem/blob/main/docs/CHANGELOG.md) — regenerated 2026-08-25 by `tools/release/publish-wiki.py`. Edit the repo copy, not the wiki.*

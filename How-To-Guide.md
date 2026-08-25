@@ -116,4 +116,4 @@ from the Fusion 360 model).*
 
 
 ---
-*Source: [`docs/HowToGuide.md`](https://github.com/jlvandusen/Z-ClassControlSystem/blob/main/docs/HowToGuide.md) — regenerated 2026-08-23 by `tools/release/publish-wiki.py`. Edit the repo copy, not the wiki.*
+*Source: [`docs/HowToGuide.md`](https://github.com/jlvandusen/Z-ClassControlSystem/blob/main/docs/HowToGuide.md) — regenerated 2026-08-25 by `tools/release/publish-wiki.py`. Edit the repo copy, not the wiki.*

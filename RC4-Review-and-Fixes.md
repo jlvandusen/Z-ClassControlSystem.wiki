@@ -309,4 +309,4 @@ axis-sign verification, asymmetries).
 
 
 ---
-*Source: [`docs/BB8_RC4_Review_and_Fixes.md`](https://github.com/jlvandusen/Z-ClassControlSystem/blob/main/docs/BB8_RC4_Review_and_Fixes.md) — regenerated 2026-08-23 by `tools/release/publish-wiki.py`. Edit the repo copy, not the wiki.*
+*Source: [`docs/BB8_RC4_Review_and_Fixes.md`](https://github.com/jlvandusen/Z-ClassControlSystem/blob/main/docs/BB8_RC4_Review_and_Fixes.md) — regenerated 2026-08-25 by `tools/release/publish-wiki.py`. Edit the repo copy, not the wiki.*
