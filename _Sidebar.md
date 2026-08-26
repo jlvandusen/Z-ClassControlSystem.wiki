@@ -1,6 +1,7 @@
 **Z-Class Control System**
 - [Home](Home)
 - [Installation](Installation)
+- [First-Time Setup](First-Time-Setup)
 - [How-To Guide](How-To-Guide)
 - [Runbook](Runbook)
 - [Rig Tuning](Rig-Tuning)

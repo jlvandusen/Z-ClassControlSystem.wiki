@@ -12,6 +12,7 @@ itself updated from this repo.
 | Page | What it's for |
 |---|---|
 | [Installation](Installation) | Setup.exe walkthrough, first run, verifying the install |
+| [First-Time Setup](First-Time-Setup) | new build / fresh boards: flash order, radio-MAC + pad pairing, first calibration, sign checks before first enable |
 | [How-To Guide](How-To-Guide) | operate the droid: power-on, controls, sounds, tuning quick path, golden rules |
 | [Runbook](Runbook) | the deep operations reference: flashing, console commands for every board, controller mapping, calibration, tuning, audio, safety, troubleshooting, dome lights, wireless bridge |
 | [Rig Tuning](Rig-Tuning) | the measured, repeatable tuning procedure (rollers and sealed shell) |

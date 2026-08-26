@@ -503,4 +503,4 @@ PCB-mounted passives per `JoeDriveV2_v9.15.pdf` p.21 (v9.1 list): 1k x1, 330 x1,
 
 
 ---
-*Source: [`docs/PCB_v9_Analysis.md`](https://github.com/jlvandusen/Z-ClassControlSystem/blob/main/docs/PCB_v9_Analysis.md) — regenerated 2026-08-25 by `tools/release/publish-wiki.py`. Edit the repo copy, not the wiki.*
+*Source: [`docs/PCB_v9_Analysis.md`](https://github.com/jlvandusen/Z-ClassControlSystem/blob/main/docs/PCB_v9_Analysis.md) — regenerated 2026-08-26 by `tools/release/publish-wiki.py`. Edit the repo copy, not the wiki.*

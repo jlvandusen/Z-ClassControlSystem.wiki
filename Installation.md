@@ -17,6 +17,7 @@
    You should see the five targets and any boards on USB.
 
 ### First session
+Bringing up a **new droid or fresh board set**? Follow [First-Time Setup](First-Time-Setup) end to end. The short form:
 | Step | Command |
 |---|---|
 | pair your PS3 / Nav pads | `bb8 pair` (guided) |

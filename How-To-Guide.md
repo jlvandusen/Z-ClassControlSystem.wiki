@@ -1,7 +1,9 @@
 # Z-Class BB-8 — Drive System How-To Guide
 
-*The friendly guide. Deep detail lives in the [Runbook](Runbook); tuning numbers in
-[RigTuning](Rig-Tuning); version history in the [CHANGELOG](Changelog).*
+*The friendly guide. Bringing up a **new build / fresh boards** for the first time?
+Start with [FirstTimeSetup](First-Time-Setup). Deep detail lives in the
+[Runbook](Runbook); tuning numbers in [RigTuning](Rig-Tuning); version history in
+the [CHANGELOG](Changelog).*
 
 ---
 
@@ -116,4 +118,4 @@ from the Fusion 360 model).*
 
 
 ---
-*Source: [`docs/HowToGuide.md`](https://github.com/jlvandusen/Z-ClassControlSystem/blob/main/docs/HowToGuide.md) — regenerated 2026-08-25 by `tools/release/publish-wiki.py`. Edit the repo copy, not the wiki.*
+*Source: [`docs/HowToGuide.md`](https://github.com/jlvandusen/Z-ClassControlSystem/blob/main/docs/HowToGuide.md) — regenerated 2026-08-26 by `tools/release/publish-wiki.py`. Edit the repo copy, not the wiki.*
