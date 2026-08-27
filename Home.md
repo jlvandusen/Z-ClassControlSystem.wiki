@@ -34,6 +34,6 @@ itself updated from this repo.
 ```
 bb8 list                 boards on USB           bb8 update [--flash]     pull from GitHub (+ reflash stale boards)
 bb8 upload <board>       compile + flash + verify bb8 monitor <board|ball> console (--log x.csv)
-bb8 tune s2s|drive|dome  live closed-loop tuner  bb8 analyze x.csv        offline tuning analysis
-bb8 pair                 PS3 / Nav pad pairing   bb8 identify             who's on which port
+bb8 flash <board>        prebuilt binary, no toolchain (BASIC)             bb8 analyze x.csv        offline tuning analysis
+bb8 tune s2s|drive|dome  live closed-loop tuner  bb8 pair                 PS3 / Nav pad pairing
 ```

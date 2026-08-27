@@ -103,4 +103,4 @@ bb8 monitor ball          # "ball" target = dome's USB port, bridges to the DRIV
 
 
 ---
-*Source: [`docs/RigTuning.md`](https://github.com/jlvandusen/Z-ClassControlSystem/blob/main/docs/RigTuning.md) — regenerated 2026-08-26 by `tools/release/publish-wiki.py`. Edit the repo copy, not the wiki.*
+*Source: [`docs/RigTuning.md`](https://github.com/jlvandusen/Z-ClassControlSystem/blob/main/docs/RigTuning.md) — regenerated 2026-08-27 by `tools/release/publish-wiki.py`. Edit the repo copy, not the wiki.*
