@@ -171,4 +171,4 @@ short form: one program per COM port, boot level, believe the banner.
 
 
 ---
-*Source: [`docs/FirstTimeSetup.md`](https://github.com/jlvandusen/Z-ClassControlSystem/blob/main/docs/FirstTimeSetup.md) — regenerated 2026-08-27 by `tools/release/publish-wiki.py`. Edit the repo copy, not the wiki.*
+*Source: [`docs/FirstTimeSetup.md`](https://github.com/jlvandusen/Z-ClassControlSystem/blob/main/docs/FirstTimeSetup.md) — regenerated 2026-09-01 by `tools/release/publish-wiki.py`. Edit the repo copy, not the wiki.*

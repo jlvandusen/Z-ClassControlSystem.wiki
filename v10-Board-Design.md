@@ -446,4 +446,4 @@ DFPlayer Mini (SD card, MP3)  ──DAC_L/R──►  MAX9744  ──BTL──�
 
 
 ---
-*Source: [`docs/PCB_v10_Design.md`](https://github.com/jlvandusen/Z-ClassControlSystem/blob/main/docs/PCB_v10_Design.md) — regenerated 2026-08-27 by `tools/release/publish-wiki.py`. Edit the repo copy, not the wiki.*
+*Source: [`docs/PCB_v10_Design.md`](https://github.com/jlvandusen/Z-ClassControlSystem/blob/main/docs/PCB_v10_Design.md) — regenerated 2026-09-01 by `tools/release/publish-wiki.py`. Edit the repo copy, not the wiki.*
